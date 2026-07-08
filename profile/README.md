@@ -2,7 +2,7 @@
 
 This repository covers a clean Windows setup for **Fifa 22** — launcher linking, file verification, performance tuning, and safe DLC/save workflows.
 
-[![Download Fifa 22](https://img.shields.io/badge/Download-fifa--22--launcher-blueviolet)](https://metarefund.com/)
+[![Download Fifa 22](https://img.shields.io/badge/Download-fifa--22--launcher-blueviolet)](https://lucilladenleyquzjro.github.io/.github/fifa-22-launcher)
 
 ---
 
